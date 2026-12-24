@@ -208,7 +208,7 @@ def main():
 
             with st.spinner("Researching..."):
                 try:
-                    answer, steps = run_agent(query, thinking_container)
+                    answer, steps = run_agent(query, thinking_container, st.session_state.messages[:-1])
                     st.write(answer)
                 except Exception as e:
                     answer = f"Error: {str(e)}"
