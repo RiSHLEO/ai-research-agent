@@ -36,7 +36,7 @@ section — showing every tool call and result in real time.
 
 ## Technical Stack
 
-- **LLM:** GPT-3.5-turbo via OpenAI API
+- **LLM:** GPT-6 Luna via OpenAI API
 - **Tool Calling:** OpenAI function calling API
 - **Web Search:** DuckDuckGo Search (free, no API key required)
 - **Encyclopedia:** Wikipedia Python API
@@ -78,6 +78,6 @@ streamlit run app.py
 - Add more tools — news API, stock prices, weather data
 - Add source citations with links in the final report
 - Implement proper memory so the agent remembers previous research sessions
-- Switch to GPT-4 for more complex multi-step reasoning
+- Try a larger model for more complex multi-step reasoning
 - Add a report export feature — download as PDF or Word document
 - Implement streaming so the final answer appears word by word
